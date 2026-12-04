@@ -18,10 +18,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
   const canonical = `/guides/${guide.slug}`;
   return {
-    title: guide.title,
+    title: guide.seoTitle ?? guide.title,
     description: guide.excerpt,
     alternates: { canonical },
-    openGraph: { title: guide.title, description: guide.excerpt, type: "article", url: canonical },
+    openGraph: { title: guide.seoTitle ?? guide.title, description: guide.excerpt, type: "article", url: canonical },
   };
 }
 

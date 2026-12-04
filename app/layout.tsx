@@ -87,10 +87,8 @@ export const metadata: Metadata = {
   alternates: { canonical: "/" },
   verification: {
     google: "j5_eDfE4W0H_KQZbRt_3lAs9Nnp-uHZuwSFLzGthtzw",
-    // Bing Webmaster Tools site verification. Renders <meta name="msvalidate.01">.
-    // TODO: paste the token from bing.com/webmasters (Add site → Meta tag option),
-    // then verify. Until this is a real token, remove it or Bing verify will fail.
-    other: { "msvalidate.01": "REPLACE_WITH_BING_WEBMASTER_TOKEN" },
+    // Bing Webmaster Tools is already verified for www.trusttourstz.com (checked
+    // 4 Dec 2026), so no msvalidate.01 tag is needed. The placeholder was removed.
   },
   openGraph: {
     siteName: "Trust Tours & Safaris",
