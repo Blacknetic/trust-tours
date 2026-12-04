@@ -86,7 +86,7 @@ export const metadata: Metadata = {
     "TALA-licensed, owner-led Tanzania operator in Arusha. Climb Kilimanjaro, track the Great Migration, explore Ngorongoro, relax in Zanzibar. 5.0★ TripAdvisor.",
   alternates: { canonical: "/" },
   verification: {
-    google: "9IOWur01z2YBwGvWn67xt020CY7G1dZUX5EF91-562I",
+    google: "j5_eDfE4W0H_KQZbRt_3lAs9Nnp-uHZuwSFLzGthtzw",
     // Bing Webmaster Tools site verification. Renders <meta name="msvalidate.01">.
     // TODO: paste the token from bing.com/webmasters (Add site → Meta tag option),
     // then verify. Until this is a real token, remove it or Bing verify will fail.
