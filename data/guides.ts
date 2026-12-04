@@ -51,6 +51,8 @@ export interface GuideSection {
 export interface Guide {
   slug: string;
   title: string;
+  // Optional longer <title> tag that catches more query variants. The H1 keeps `title`.
+  seoTitle?: string;
   topic: GuideTopic;
   excerpt: string;
   // Optional hero image for the /guides explorer detail panel. When unset the
@@ -4263,16 +4265,18 @@ export const guides: Guide[] = [
 
   {
     slug: "best-tanzania-safari-company",
-    title: "Best Tanzania Safari Company: An Honest Checklist",
+    title: "Best Tanzania Safari Companies: How to Choose One (2026 Checklist)",
+    seoTitle:
+      "Best Tanzania Safari Companies 2026: How to Choose a Safari Tour Operator in Tanzania - 5-Point Checklist, Red Flags and Questions to Ask",
     topic: "Planning",
     excerpt:
-      "Every operator's website claims to be the best — that's marketing, not information. Here's the actual checklist that separates a trustworthy Tanzania safari company or tour operator from a risky one, and how we measure up against it ourselves.",
-    updated: "2026-08-18",
-    readMinutes: 8,
+      "How to find the best Tanzania safari companies for your trip: the 5 checks that separate a trustworthy safari tour operator from a risky one, the types of operator compared, red flags, the questions to ask, and where to read independent reviews.",
+    updated: "2026-12-04",
+    readMinutes: 10,
     keyTakeaway:
       "There's no single 'best' Tanzania safari company — but there is a clear, checkable list that separates trustworthy operators from risky ones: a real TALA licence (Class A), owned guides and vehicles rather than subcontracting, independently verifiable reviews, direct pricing with no hidden markup, and a named person who answers you personally rather than a call centre. Run this checklist on any operator you're considering — including us. We're TALA Class A, No. 014216, own our crew and vehicles, and carry 5.0 from 97 reviews on TripAdvisor.",
     intro:
-      "Search 'best Tanzania safari company' and every result — ours included, if we're honest — will tell you they're the best. That's not useful information. What's actually useful is a checklist you can run against any operator in five minutes, before you send a deposit. Here's what genuinely separates a trustworthy Tanzania tour operator from a well-designed website, and exactly how we measure up against it ourselves — verify it, don't take our word for it.",
+      "The best Tanzania safari companies are the ones you can check, not the ones with the loudest claims. Search 'best Tanzania safari company' and every result — ours included, if we're honest — will tell you they're the best. That's not useful information. What's actually useful is a checklist you can run against any operator in five minutes, before you send a deposit. Here's what genuinely separates a trustworthy Tanzania tour operator from a well-designed website, and exactly how we measure up against it ourselves — verify it, don't take our word for it.",
     primaryCta: { label: "Verify us, then talk to Ombeni", href: "/contact" },
     trustStrip: true,
     inlineCtaAfter: 2,
@@ -4298,6 +4302,53 @@ export const guides: Guide[] = [
         heading: "Why 'book direct' matters more than any single review",
         paragraphs: [
           "A five-star average tells you the trips went well. It doesn't tell you whether the company you're paying is the one actually running your trip, or a reseller who subcontracts to whoever's available that week — which is where service quality quietly slips. This is the real difference between booking direct with a licensed operator and booking through an OTA, and it's worth understanding before price becomes the deciding factor. See [why booking direct changes the outcome, not just the price](/guides/book-direct-vs-ota).",
+        ],
+      },
+      {
+        heading: "The types of Tanzania safari companies, compared",
+        paragraphs: [
+          "Most 'best of' lists mix very different kinds of business. Knowing which kind you are talking to tells you who will actually run your trip and where your money goes.",
+        ],
+        table: {
+          caption: "Four ways to book a Tanzania safari.",
+          headers: ["Type", "Who runs the trip", "Good for", "Watch for"],
+          rows: [
+            ["Local operator based in Arusha", "Their own guides and vehicles, if they say so and you check", "Private, tailored trips and talking to the people on the ground", "Licence, recent independent reviews, written terms"],
+            ["International tour company", "Usually a local operator they contract in Tanzania", "One booking that bundles flights, insurance and several countries", "Ask which local company runs the ground part"],
+            ["Online marketplace or booking site", "The operator listed on the trip, not the website", "Comparing many operators and reading reviews in one place", "Check the operator itself, not just the platform's badge"],
+            ["Budget group or camping operator", "Local operator, often shared vehicles and tented camps", "Lowest cost per person", "A price close to the park fees leaves little for guides, vehicles and food"],
+          ],
+        },
+      },
+      {
+        heading: "Red flags to walk away from",
+        bullets: [
+          "No licence number, or a licence in a different company name from the one taking your money.",
+          "A total price that barely covers the park fees. Park and concession fees are fixed by the authorities, so a price close to them means something else is being cut. Our [safari cost guide](/guides/how-much-tanzania-safari-cost) shows what a realistic price is made of.",
+          "Pressure to pay the full amount immediately, or a 'discount' that expires today.",
+          "No written itinerary naming each night's lodge or camp, and no written cancellation terms.",
+          "Reviews only on the company's own website, or only a handful of very old ones.",
+          "Every question answered by a different person, or nobody who can tell you who your guide will be.",
+        ],
+      },
+      {
+        heading: "Questions to ask any operator before you pay",
+        bullets: [
+          "What is your TALA licence number and category, and what company name is it under?",
+          "Are the guide and the vehicle your own, or do you hand the trip to another company?",
+          "Which lodge or camp is each night, and what exactly is included and excluded?",
+          "What deposit do you need, when is the balance due, and what happens if I cancel?",
+          "Who will I deal with before the trip, and how do I reach someone while I'm on safari?",
+        ],
+        callout: {
+          tone: "tip",
+          text: "A good operator answers all five in writing, quickly and without dodging. How they answer is the best preview of how your trip will be run.",
+        },
+      },
+      {
+        heading: "Where to read independent reviews of Tanzania safari companies",
+        paragraphs: [
+          "Compare operators on platforms they don't control: TripAdvisor's company pages and Tanzania forum, Google reviews, and SafariBookings, which lists operators with verified traveller reviews. Read the most recent reviews, not just the average, and look at how the company replies to the rare unhappy one.",
         ],
       },
       {
@@ -4334,6 +4385,16 @@ export const guides: Guide[] = [
       },
     ],
     faqs: [
+      {
+        question: "Which are the best safari companies in Tanzania?",
+        answer:
+          "There is no independent official ranking. The most useful shortlists come from platforms the operators don't control, such as TripAdvisor, Google reviews and SafariBookings. Pick three or four companies with many recent reviews, then run the five checks in this guide on each: licence, who runs the trip, independent reviews, a clear price and a named person you deal with.",
+      },
+      {
+        question: "Is it better to book a local Tanzanian operator or an international tour company?",
+        answer:
+          "An international company is convenient if you want flights, insurance and several countries in one booking, but the ground part is usually run by a local operator they contract. Booking a licensed local operator directly means you deal with the people running your trip and no one in between takes a share. Either can work well if the company passes the checks above.",
+      },
       {
         question: "What makes a good Tanzania safari company?",
         answer:
