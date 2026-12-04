@@ -5,6 +5,7 @@ import Footer from "@/components/Footer";
 import WhatsAppButton from "@/components/WhatsAppButton";
 import CrispChat from "@/components/CrispChat";
 import GoogleAnalytics from "@/components/GoogleAnalytics";
+import AhrefsAnalytics from "@/components/AhrefsAnalytics";
 import MicrosoftClarity from "@/components/MicrosoftClarity";
 import StripTrackingParams from "@/components/StripTrackingParams";
 import QuoteModalProvider from "@/components/QuoteModal";
@@ -117,6 +118,7 @@ export default function RootLayout({
         <WhatsAppButton />
         <CrispChat />
         <GoogleAnalytics />
+        <AhrefsAnalytics />
         <MicrosoftClarity />
         <StripTrackingParams />
       </body>
