@@ -39,6 +39,7 @@ export function climbLinks(slug: string): ClimbLinks {
       { href: "/kilimanjaro/guide", label: "Kilimanjaro guide 2026–2028" },
       guide("how-much-to-climb-kilimanjaro", "What a Kilimanjaro climb really costs"),
       guide("kilimanjaro-group-vs-private", "Group or private climb?"),
+      guide("how-to-choose-tour-operator", "Check an operator's TALA licence"),
       { href: "/kilimanjaro/groups", label: "Join a group departure" },
       guide("climbing-kilimanjaro-solo", "Climbing solo? Join a group"),
     ],

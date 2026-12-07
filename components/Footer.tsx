@@ -34,7 +34,7 @@ const USEFUL_INFO = [
   { href: "/guides/tipping-in-tanzania", label: "Tipping in Tanzania" },
   { href: "/guides/travel-insurance-tanzania", label: "Travel insurance" },
   { href: "/guides/is-tanzania-safe", label: "Is Tanzania safe?" },
-  { href: "/guides/how-to-choose-tour-operator", label: "Choosing an operator" },
+  { href: "/guides/how-to-choose-tour-operator", label: "Check an operator's licence" },
   { href: "/guides/book-direct-vs-ota", label: "Why book direct" },
 ];
 

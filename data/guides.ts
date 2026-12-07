@@ -4130,11 +4130,13 @@ export const guides: Guide[] = [
 
   {
     slug: "how-to-choose-tour-operator",
-    title: "Verify a Tanzania Operator's Licence",
+    title: "TALA Licence: How to Verify a Tanzania Tour Operator Is Legit (2026)",
+    seoTitle:
+      "TALA Licence Tanzania: How to Check a Tanzania Tour Operator Is Licensed and Legit - TALA License Number, Class A Meaning, Scam Red Flags and a 5-Step Check (2026)",
     topic: "Planning",
     excerpt:
       "How to verify a Tanzania tour operator is licensed: what TALA is, what Class A means, how to check a licence number, and the red flags to watch for.",
-    updated: "2026-07-26",
+    updated: "2026-12-07",
     readMinutes: 9,
     keyTakeaway:
       "To verify a Tanzania tour operator is legitimate, ask for its TALA licence number and category and check the company name matches. TALA — the Tourism Agents Licensing Authority — is Tanzania's official operator register, and Class A is the full tour-operator licence. A real operator gives you its number instantly; the red flags are no published licence number, prices below the fixed park fees, and no physical address. Run the five-step check below on any operator before you pay — including us: we're TALA Class A, No. 014216.",

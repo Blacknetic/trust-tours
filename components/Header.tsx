@@ -595,7 +595,7 @@ const NAV: NavItem[] = [
         children: [
           { href: "/guides/tanzania-travel-guide", label: "Tanzania travel guide" },
           { href: "/guides/best-time-to-visit-tanzania", label: "Best time to visit" },
-          { href: "/guides/how-to-choose-tour-operator", label: "Choosing an operator" },
+          { href: "/guides/how-to-choose-tour-operator", label: "Check an operator's licence" },
         ],
       },
       {
