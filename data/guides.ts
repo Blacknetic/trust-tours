@@ -5039,34 +5039,115 @@ export const guides: Guide[] = [
   // ───────────────────────────────────────────────────────────────────
   {
     slug: "mount-meru-climb-guide",
-    title: "Climbing Mount Meru: Tanzania's Underrated Giant",
+    // Upgraded 7 Dec 2026 for "climb mount meru" (GSC, Sep to Dec 2026: 530 impressions at position 67, plus
+    // "climb mount meru in tanzania" 248 at 64; Ahrefs US: "mount meru" 1,700/mo, "mount meru tanzania" 200,
+    // "climb mount meru" 90, KD 2 to 21). Prices come from data/meru (Ombeni's planning prices). Park fees
+    // from the TANAPA tariff 2023/2024, the tariff TANAPA still publishes: Arusha NP conservation USD 50 per
+    // adult per day (USD 45 from 15 March to 15 May), Miriakamba and Saddle huts USD 30 per night, the Meru
+    // ranger USD 15 per group per day, rescue fee USD 20 per person per climb, before 18% VAT; children 5 to
+    // 15 pay USD 15 and USD 10 for huts. Hut altitudes as on the trip pages.
+    title: "Climb Mount Meru: Days, Cost, Park Fees and Best Time (2026 Guide)",
+    seoTitle:
+      "Climb Mount Meru in Tanzania - Mount Meru Climb Guide 2026: 3 or 4 Days on the Momella Route, Cost and Park Fees, How Hard It Is, Best Time and Meru Before Kilimanjaro",
     topic: "Trekking",
     excerpt:
-      "A 4,566 m volcano through a wildlife-rich national park — a spectacular climb in its own right, and the smartest warm-up for Kilimanjaro.",
-    updated: "2026-11-04",
-    readMinutes: 7,
+      "How to climb Mount Meru (4,566 m) in Tanzania: the Momella Route day by day, 3, 4 or 5 days, what a climb costs and the official park fees, how hard it is, the best months, and climbing Meru before Kilimanjaro.",
+    updated: "2026-12-07",
+    readMinutes: 10,
     keyTakeaway:
-      "Mount Meru (4,566 m) is Tanzania's second-highest mountain and one of its finest treks — a 3-to-4-day climb through Arusha National Park, past giraffe and buffalo, to a dramatic knife-edge summit ridge. It's a wonderful objective on its own and an ideal acclimatization climb before Kilimanjaro.",
+      "To climb Mount Meru (4,566 m), Tanzania's second-highest mountain, you walk the Momella Route inside Arusha National Park in 3 or 4 days, with a guide and an armed park ranger, sleeping in two mountain huts, Miriakamba (about 2,514 m) and Saddle Hut (about 3,570 m). Summit day reaches Socialist Peak before dawn. With Trust Tours a private climb costs from $1,190 per person for two climbers, or from $895 each for four or more, with park fees, huts, ranger, crew, meals and transfers to the gate included. The best months are June to October and January to February.",
     intro:
-      "Overshadowed by its giant neighbour, Mount Meru is one of Tanzania's best-kept secrets — a strikingly beautiful volcano that rewards climbers with wildlife on the lower slopes, a knife-edge summit ridge, and a sunrise view of Kilimanjaro floating above the clouds. Whether as a standalone adventure or a warm-up for Kili, here's why it deserves your attention.",
+      "Overshadowed by its giant neighbour, Mount Meru is one of Tanzania's best climbs: a volcano that starts like a walking safari, with giraffes and buffaloes on the lower slopes, and ends on a knife-edge ridge with a sunrise view of Kilimanjaro above the clouds. This guide covers everything you need to plan a Mount Meru climb: the route day by day, how many days to take, what it costs including the official park fees, how hard it is, when to go, and how to pair it with Kilimanjaro.",
     primaryCta: { label: "View the 4-day Mount Meru climb", href: "/trekking/4-day-mount-meru" },
-    inlineCtaAfter: 1,
+    inlineCtaAfter: 2,
+    trustStrip: true,
     sections: [
+      {
+        heading: "Mount Meru at a glance",
+        table: {
+          headers: ["", "Mount Meru"],
+          rows: [
+            ["Height", "4,566 m (14,980 ft) at Socialist Peak, Tanzania's second-highest mountain"],
+            ["Where", "Arusha National Park, near Arusha town"],
+            ["Route", "The Momella Route: Momella Gate, Miriakamba Hut, Saddle Hut, Socialist Peak"],
+            ["Days", "3 or 4 days on the mountain; 5 days with a Tarangire safari"],
+            ["Nights", "Mountain huts (bunkhouses), not tents"],
+            ["Who walks with you", "A mountain guide, an armed park ranger, a cook and porters"],
+            ["Cost with us", "From $1,190 per person for two climbers, from $895 each for four or more"],
+            ["Best months", "June to October and January to February"],
+          ],
+        },
+      },
       {
         heading: "A climb through a national park",
         paragraphs: [
-          "What sets Meru apart is that it rises through Arusha National Park, so the lower slopes are alive with wildlife. You walk — accompanied by an armed ranger — past giraffe, buffalo, warthog and colobus monkeys, something no other major trek in the region offers. The route climbs through forest and moorland to the crater rim and along an exhilarating ridge to Socialist Peak at 4,566 m.",
+          "What sets Meru apart is that it rises through Arusha National Park, so the lower slopes are alive with wildlife. You walk, accompanied by an armed ranger, past giraffe, buffalo, warthog and colobus monkeys, something no other major trek in the region offers. The route climbs through forest and moorland to the crater rim and along an exhilarating ridge to Socialist Peak at 4,566 m.",
         ],
       },
       {
-        heading: "The smart acclimatization warm-up",
+        heading: "The Momella Route day by day",
         paragraphs: [
-          "Meru's altitude makes it an excellent pre-acclimatization climb before Kilimanjaro. Summiting Meru a few days before you start Kili gives your body a real head start on adapting to thin air, which can meaningfully improve your Kilimanjaro summit chances. Leave a rest day or two in between so you arrive at Kili's gate adapted, not tired.",
+          "There is one route up Mount Meru, the Momella Route, which starts at Momella Gate on the eastern side of Arusha National Park. On the 4-day climb, the one we recommend for most hikers, the days run like this:",
+        ],
+        bullets: [
+          "Day 1, Momella Gate to Miriakamba Hut (about 2,514 m): register at the gate, meet your guide, crew and ranger, then walk through open grassland and montane forest with the chance of giraffes, buffaloes and colobus monkeys.",
+          "Day 2, Miriakamba Hut to Saddle Hut (about 3,570 m): a steeper climb through forest and giant heather. In the afternoon, an optional walk up Little Meru (3,820 m) helps you acclimatise.",
+          "Day 3, summit day: leave Saddle Hut in the night to reach Socialist Peak (4,566 m) around sunrise along the crater rim, then descend to Miriakamba Hut for the night.",
+          "Day 4, Miriakamba Hut to Momella Gate: walk down through the forest, with more wildlife on the lower slopes, and transfer back to Arusha.",
+        ],
+        callout: {
+          tone: "info",
+          text: "On the 3-day climb, day 3 continues from the summit all the way down to the gate, which makes a very long day. The 4-day climb breaks it with a night at Miriakamba.",
+        },
+      },
+      {
+        heading: "3, 4 or 5 days: which Mount Meru climb?",
+        table: {
+          headers: ["Climb", "What it is", "Best for"],
+          rows: [
+            ["3-Day Mount Meru", "Two days up, summit and full descent on day 3; a lodge night near Momella before and an Arusha night after", "Fit, experienced hikers who are short on time"],
+            ["4-Day Mount Meru", "Adds a night at Miriakamba after the summit, so summit day is shorter", "Most hikers, and a Kilimanjaro warm-up"],
+            ["5-Day Mount Meru & Tarangire", "A 3-day climb, a night in Arusha, then a private day safari in Tarangire", "Seeing elephants after the climb"],
+          ],
+        },
+      },
+      {
+        heading: "How much does it cost to climb Mount Meru?",
+        paragraphs: [
+          "A private Mount Meru climb with Trust Tours costs from $1,350 for one climber, $1,190 per person for two, $1,055 per person for three and $895 per person for four or more. The price includes the mountain guide, the armed ranger, Arusha National Park fees for the climb, the two mountain huts, porters and a cook, meals on the mountain, drinking water and the transfer to and from Momella Gate. The 5-day climb with a Tarangire safari is from $1,255 per person for two. Your written quote confirms the price for your dates before you pay a deposit.",
+          "Most of the cost of any Meru climb is government fees. On the published tariff of Tanzania National Parks, for visitors from outside East Africa:",
+        ],
+        table: {
+          headers: ["Park fee", "Per adult (16+)", "Child 5 to 15"],
+          rows: [
+            ["Arusha National Park conservation fee, per day", "$50 ($45 from 15 March to 15 May)", "$15"],
+            ["Miriakamba or Saddle Hut, per night", "$30", "$10"],
+            ["Armed ranger for climbing Meru, per group per day", "$15", "Shared by the group"],
+            ["Rescue fee, per person per climb", "$20", "$20"],
+          ],
+          caption: "Tanzania National Parks tariff 2023/2024, the tariff TANAPA still publishes, before 18% VAT. Children under 5 enter free.",
+        },
+        callout: {
+          tone: "tip",
+          text: "Not included: international flights, visas and travel insurance, hotel nights before or after the climb unless added, airport transfers unless added, sleeping bag and personal gear, and tips. As a guide, budget about $30 a day for your guide, $20 a day for the cook and $10 a day for each porter, shared among your group.",
+        },
+      },
+      {
+        heading: "How hard is it to climb Mount Meru?",
+        paragraphs: [
+          "Meru isn't an easy walk. The summit ridge is steep, rocky and exposed, with some scrambling, and summit night is cold and often windy. Reasonable fitness and some hiking experience are needed, so train with regular walks, uphill exercise and long hikes before you come. Many climbers find a day on Meru tougher than a day on Kilimanjaro.",
+          "At 4,566 metres, altitude sickness is possible. Tell your guide straight away about a headache, nausea, dizziness or unusual tiredness. The guide and ranger can turn the group back if the weather is unsafe or a climber is unwell, so the summit can never be guaranteed.",
+        ],
+      },
+      {
+        heading: "Climbing Mount Meru before Kilimanjaro",
+        paragraphs: [
+          "Meru's altitude makes it a natural warm-up for Kilimanjaro. Several days of walking, sleeping and climbing at altitude give your body a head start on adapting to thin air before the bigger mountain, and let you test your boots, layers and daypack. Leave a rest day or two in between so you arrive at Kili's gate adapted, not tired. Meru helps, but it doesn't guarantee you'll avoid altitude sickness on Kilimanjaro.",
         ],
         diagram: "acclimatization",
         callout: {
           tone: "tip",
-          text: "Climbing Meru then Kilimanjaro is one of the best ways to boost your odds on the big mountain. Allow roughly two weeks for the pair, with rest days between.",
+          text: "Allow roughly two weeks for Meru and Kilimanjaro together, with rest days between.",
         },
       },
       {
@@ -5097,31 +5178,55 @@ export const guides: Guide[] = [
         },
       },
       {
-        heading: "What to expect",
+        heading: "What to bring",
         bullets: [
-          "3–4 days on the mountain, sleeping in huts (not tents)",
-          "An armed ranger accompanies you through the wildlife zones",
-          "A pre-dawn summit push along a dramatic crater rim",
-          "Sunrise views of Kilimanjaro across the plains",
-          "Far fewer climbers than Kilimanjaro — often blissfully quiet",
+          "Waterproof hiking boots with good grip for forest paths and rocky ground",
+          "Warm layers: base layers and a fleece or insulated jacket for summit night",
+          "A waterproof jacket and trousers",
+          "Warm hat and gloves for the summit ridge",
+          "Headlamp and spare batteries for the climb before dawn",
+          "Daypack and water bottles",
+          "Sunglasses and sunscreen",
+          "Trekking poles for balance and the descents",
+          "A warm sleeping bag for the huts (you can rent one, with other kit, before the climb)",
         ],
       },
     ],
     faqs: [
       {
+        question: "How many days do you need to climb Mount Meru?",
+        answer:
+          "Three or four days on the mountain. The 3-day climb goes up in two days and comes all the way down on summit day; the 4-day climb, which we recommend for most hikers, adds a night at Miriakamba Hut after the summit so the longest day is shorter.",
+      },
+      {
+        question: "How much does it cost to climb Mount Meru?",
+        answer:
+          "With Trust Tours, a private climb costs from $1,190 per person for two climbers and from $895 each for four or more, with park fees, huts, ranger, crew, meals and transfers to the gate included. The official park fees alone are $50 a day for Arusha National Park, $30 a night for the huts, $15 a day for the ranger per group and a $20 rescue fee, before VAT.",
+      },
+      {
         question: "How hard is Mount Meru?",
         answer:
-          "It's a challenging trek — shorter than Kilimanjaro but steep, with a long summit day along an exposed ridge. Reasonable hiking fitness is needed. Many find it tougher per day than Kili, but hugely rewarding.",
+          "It's a challenging trek: shorter than Kilimanjaro but steep, with a long summit day along an exposed ridge. Reasonable hiking fitness is needed. Many find it tougher per day than Kili, but hugely rewarding.",
+      },
+      {
+        question: "Do you need a guide to climb Mount Meru?",
+        answer:
+          "Yes. Climbs are organised through a licensed operator with a mountain guide, and because Meru is inside Arusha National Park, an armed park ranger walks with every group through the wildlife areas.",
+      },
+      {
+        question: "Where do you sleep on Mount Meru?",
+        answer:
+          "In shared mountain huts at Miriakamba (about 2,514 m) and Saddle Hut (about 3,570 m). They're simple bunkhouses, not lodges, so bring a warm sleeping bag.",
       },
       {
         question: "Should I climb Mount Meru before Kilimanjaro?",
         answer:
-          "If you have the time, it's an excellent idea. Meru's altitude pre-acclimatizes you, improving your Kilimanjaro summit chances, and it's a superb trek in its own right. Leave a rest day or two between the two climbs.",
+          "If you have the time, it's an excellent idea. Meru's altitude helps you acclimatise before Kilimanjaro, and it's a superb trek in its own right. Leave a rest day or two between the two climbs.",
       },
       {
         question: "How high is Mount Meru?",
         answer:
-          "Mount Meru reaches 4,566 m at Socialist Peak, making it Tanzania's second-highest mountain after Kilimanjaro.",
+          "Mount Meru reaches 4,566 m (14,980 ft) at Socialist Peak, making it Tanzania's second-highest mountain after Kilimanjaro.",
       },
     ],
     relatedGuides: [
