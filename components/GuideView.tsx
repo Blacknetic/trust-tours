@@ -13,6 +13,7 @@ import TrustStrip from "@/components/TrustStrip";
 import Reveal from "@/components/Reveal";
 import Parallax from "@/components/Parallax";
 import ScrollProgressSpine from "@/components/ScrollProgressSpine";
+import GuideSideForm, { GuideFormBar } from "@/components/GuideSideForm";
 import type { GuideTable, GuideCallout } from "@/data/guides";
 
 // Render lightweight [label](/path) links inside guide prose as inline <Link>s.
@@ -256,7 +257,8 @@ export default function GuideView({ guide }: { guide: Guide }) {
       </section>
 
       {/* ── Article body ──────────────────────────────────────── */}
-      <article className="max-w-3xl mx-auto px-4 md:px-6 py-10 md:py-14">
+      <div className="max-w-6xl mx-auto px-4 md:px-6 py-10 md:py-14 lg:grid lg:grid-cols-[minmax(0,1fr)_340px] lg:gap-12">
+      <article className="max-w-3xl min-w-0">
         {/* Direct-answer box (AEO snippet) */}
         <Reveal>
           <div
@@ -409,6 +411,15 @@ export default function GuideView({ guide }: { guide: Guide }) {
         </div>
       </article>
 
+      {/* Side request form: sticky beside the article on desktop, after it on phones */}
+      <aside id="request" className="mt-10 lg:mt-0 scroll-mt-24">
+        <div className="lg:sticky lg:top-24">
+          <GuideSideForm topic={guide.topic} guideTitle={guide.title} slug={guide.slug} />
+        </div>
+      </aside>
+      </div>
+      <GuideFormBar />
+
       {/* ── Keep reading (lateral interlinking) ───────────────── */}
       {relatedGuides.length > 0 && (
         <section className="max-w-3xl mx-auto px-4 md:px-6 pb-12">
@@ -464,6 +475,8 @@ export default function GuideView({ guide }: { guide: Guide }) {
         ctaLabel="Ask on WhatsApp"
         waMessage="Hi Ombeni! I've been reading your travel guides and have a few questions about planning a trip."
       />
+      {/* Room for the phone bar so it never covers the end of the page */}
+      <div className="h-20 lg:hidden" aria-hidden="true" />
     </>
   );
 }
