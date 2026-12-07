@@ -40,6 +40,7 @@ export function crossingLinks(slug: string): ClimbLinks {
     prices: [
       guide("how-much-tanzania-safari-cost", "What a safari really costs"),
       guide("best-tanzania-safari-company", "How to choose a safari company"),
+      guide("how-to-choose-tour-operator", "Check an operator's TALA licence"),
     ],
     itinerary: [
       guide("ngorongoro-crater-guide", "Ngorongoro Crater"),
@@ -71,6 +72,7 @@ export function calvingLinks(slug: string): ClimbLinks {
     prices: [
       guide("how-much-tanzania-safari-cost", "What a safari really costs"),
       guide("best-tanzania-safari-company", "How to choose a safari company"),
+      guide("how-to-choose-tour-operator", "Check an operator's TALA licence"),
     ],
     itinerary: [
       guide("tarangire-guide", "Tarangire National Park"),

@@ -23,7 +23,7 @@ export function gemLinks(slug: string): ClimbLinks {
       guide("tanzania-gemstones-guide", "Tanzania's gemstones"),
       guide("tanzania-cultural-tours-guide", "Cultural tours in Tanzania"),
     ],
-    prices: [guide("how-to-choose-tour-operator", "How to choose a tour operator")],
+    prices: [guide("how-to-choose-tour-operator", "Check an operator's TALA licence")],
     itinerary: [guide("tanzania-travel-guide", "Tanzania travel guide")],
     inclusions: [guide("tipping-in-tanzania", "Tipping"), guide("travel-insurance-tanzania", "Travel insurance")],
     planning: [

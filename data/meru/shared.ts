@@ -55,7 +55,7 @@ export function meruLinks(slug: string): ClimbLinks {
       guide("kilimanjaro-and-mount-meru", "Meru before Kilimanjaro"),
     ],
     prices: [
-      guide("how-to-choose-tour-operator", "How to choose a tour operator"),
+      guide("how-to-choose-tour-operator", "Check an operator's TALA licence"),
       guide("book-direct-vs-ota", "Booking direct"),
     ],
     itinerary: [
