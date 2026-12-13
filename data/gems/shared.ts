@@ -69,7 +69,7 @@ const FAQS: FAQ[] = [
 type GemTrip = Pick<
   TripPackage,
   | "slug" | "seoTitle" | "metaDescription" | "destinations" | "title" | "shortName" | "days"
-  | "heroImage" | "summary" | "overview" | "atAGlance" | "highlights" | "itinerary"
+  | "heroImage" | "summary" | "overview" | "overviewImage" | "atAGlance" | "highlights" | "itinerary"
   | "included" | "excluded" | "difficulty"
 > & { sections: ContentSection[]; faqs: FAQ[] };
 

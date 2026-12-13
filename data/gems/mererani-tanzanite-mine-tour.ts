@@ -22,6 +22,14 @@ export const mereraniMineTour = gemTrip({
     "With a licensed local guide, you visit the mining area and learn how small-scale miners work, often deep underground. You watch rough stones being sorted and cut, and visit a nearby Maasai village, whose people live alongside the mines.",
     "The area is about 60 km from Arusha and close to Kilimanjaro Airport, so the tour fits well at the start or end of a safari or climb.",
   ],
+  overviewImage: {
+    src: "/images/gems/tanzanite-rough-and-cut-merelani.webp",
+    alt: "A rough tanzanite crystal next to a cut oval tanzanite, both from the C-Block mine in the Merelani Hills",
+    caption: "Rough and cut tanzanite from the C-Block mine at Merelani. The rough crystal shows the blue and violet tones the stone is known for.",
+    credit: "Photo: Didier Descouens, CC BY 3.0, via Wikimedia Commons",
+    creditHref: "https://commons.wikimedia.org/wiki/File:Zo%C3%AFsite_(Tanzanite).jpg",
+    fit: "contain",
+  },
   atAGlance: [
     { label: "Duration", value: "A full day" },
     { label: "Start and finish", value: "Your hotel in Arusha or Moshi" },
@@ -93,6 +101,47 @@ export const mereraniMineTour = gemTrip({
     "Travel insurance.",
   ],
   sections: [
+    {
+      heading: "The minerals of Mererani",
+      paragraphs: [
+        "Tanzanite is the blue to violet variety of the mineral zoisite, and the Merelani Hills are the only place it is mined. The same hills also give collectors other prized minerals, including green tsavorite garnet and green diopside, which you may see at the sorting tables and in the cutting workshop.",
+        "The photos below are museum and collectors' specimens from Merelani, shown so you know what to look for. They are not stones for sale on our tours.",
+      ],
+      images: [
+        {
+        src: "/images/gems/tanzanite-crystal-merelani.webp",
+        alt: "A single blue-violet tanzanite crystal from the Merelani Hills on a black background",
+        caption: "A tanzanite crystal from the Merelani Hills, as it comes out of the ground before cutting.",
+        credit: "Photo: Parent Géry, CC BY-SA 3.0, via Wikimedia Commons",
+        creditHref: "https://commons.wikimedia.org/wiki/File:Tanzanite_(Tanzanie).JPG",
+        fit: "contain",
+      },
+        {
+        src: "/images/gems/tanzanite-graphite-laumontite-merelani.webp",
+        alt: "Blue tanzanite crystals growing among black graphite and white laumontite crystals in a rock from Merelani",
+        caption: "Tanzanite crystals in their host rock, with black graphite and white laumontite, from the Merelani Hills.",
+        credit: "Photo: Parent Géry, CC BY-SA 3.0, via Wikimedia Commons",
+        creditHref: "https://commons.wikimedia.org/wiki/File:Tanzanite,_graphite,_laumontite.jpg",
+        fit: "contain",
+      },
+        {
+        src: "/images/gems/tsavorite-garnet-merelani.webp",
+        alt: "Bright green tsavorite garnet crystals set in pale rock from the Merelani Hills",
+        caption: "Tsavorite, a green garnet, in its rock from the Merelani Hills.",
+        credit: "Photo: Lech Darski, CC BY-SA 4.0, via Wikimedia Commons",
+        creditHref: "https://commons.wikimedia.org/wiki/File:Granat,_Tsaworyt_(Tsavorite)_-_Merelani_Hills,_Tanzania.jpg",
+        fit: "contain",
+      },
+        {
+        src: "/images/gems/diopside-crystal-merelani.webp",
+        alt: "A tall lime-green diopside crystal from the Merelani Hills on a white background",
+        caption: "A lime-green diopside crystal, about 4.4 cm tall, from the Merelani Hills.",
+        credit: "Photo: Robert M. Lavinsky, CC BY-SA 3.0, via Wikimedia Commons",
+        creditHref: "https://commons.wikimedia.org/wiki/File:Diopside-tmu17b.jpg",
+        fit: "contain",
+      },
+      ],
+    },
     {
       heading: "Safety at the mines",
       bullets: [
