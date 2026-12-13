@@ -9,11 +9,29 @@ export function ContentFigure({ image, className = "" }: { image: ContentImage; 
   return (
     <figure className={className}>
       <div className="relative aspect-[16/9] rounded-2xl overflow-hidden" style={{ background: "var(--snow)" }}>
-        <Photo src={image.src} alt={image.alt} fill sizes="(max-width: 1024px) 100vw, 760px" className="object-cover" />
+        <Photo
+          src={image.src}
+          alt={image.alt}
+          fill
+          sizes="(max-width: 1024px) 100vw, 760px"
+          className={image.fit === "contain" ? "object-contain" : "object-cover"}
+        />
       </div>
-      {image.caption && (
+      {(image.caption || image.credit) && (
         <figcaption className="text-sm mt-2" style={{ color: "var(--ink)", opacity: 0.75 }}>
           {image.caption}
+          {image.credit && (
+            <>
+              {image.caption ? " " : ""}
+              {image.creditHref ? (
+                <a href={image.creditHref} target="_blank" rel="noopener noreferrer" className="underline">
+                  {image.credit}
+                </a>
+              ) : (
+                image.credit
+              )}
+            </>
+          )}
         </figcaption>
       )}
     </figure>

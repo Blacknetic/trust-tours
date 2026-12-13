@@ -25,6 +25,12 @@ export interface ContentImage {
   src: string;
   alt: string;
   caption?: string;
+  // Photographer and licence for third-party photos (e.g. Wikimedia Commons),
+  // shown after the caption and linked to the file page.
+  credit?: string;
+  creditHref?: string;
+  // "contain" shows the whole photo (specimens, portrait shots) instead of cropping it to 16:9.
+  fit?: "cover" | "contain";
 }
 
 export interface ContentTable {
